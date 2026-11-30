@@ -1,28 +1,27 @@
-📊 Báo cáo đồ gia dụng hot – 29/11/2026
+📊 Báo cáo đồ gia dụng hot – 30/11/2026
 
-1. Thiết bị nhà bếp thông minh (Nồi, chảo, dụng cụ bếp)
-- Lý do hot: Đợt khuyến mãi Black Friday giảm giá sâu tới 50%, khởi điểm từ 99.000 đồng thu hút lượng người mua lớn.
-- Hook video: Nâng cấp căn bếp sang xịn mịn mùa sale với giá chỉ từ 99k, bỏ qua là tiếc hừ hừ!
+1. Máy hút bụi thông minh
+- Lý do hot: Thu hút nhiều lượt săn sale dịp cuối năm, hỗ trợ nhu cầu làm sạch nhà cửa chuẩn bị đón Tết.
+- Hook video: Dọn nhà đón Tết cực nhàn chỉ nhờ chiếc máy hút bụi nhỏ gọn này!
 
-2. Máy hút bụi thông minh
-- Lý do hot: Thuộc top thiết bị gia dụng bán chạy đợt siêu sale dịp cuối năm phục vụ nhu cầu dọn dẹp nhà cửa.
-- Hook video: Dọn nhà đón Tết nhẹ nhõm hẳn nhờ chiếc máy hút bụi đang sale đậm này!
+2. Thiết bị & Dụng cụ nhà bếp thông minh
+- Lý do hot: Được ưu đãi giảm giá sâu đến 50% từ các chương trình khuyến mãi mua sắm lớn.
+- Hook video: Nâng cấp góc bếp sang xịn mịn chỉ từ 99k, bạn đã thử chưa?
 
-3. Thiết bị sưởi ấm gia đình (Máy sưởi, quạt sưởi điện)
-- Lý do hot: Thời tiết miền Bắc và miền Trung đón không khí lạnh tăng cường, kèm cảnh báo an toàn tránh dùng bếp than sưởi kín.
-- Hook video: Trời rét đậm rồi, đừng đốt than nguy hiểm, dùng ngay dòng máy sưởi an toàn này cho cả nhà!
+3. Quạt sưởi & Máy sưởi điện gia đình
+- Lý do hot: Không khí lạnh tăng cường kèm cảnh báo nguy cơ sưởi ấm bằng bếp than trong phòng kín.
+- Hook video: Đừng dùng bếp sưởi nguy hiểm nữa, thay bằng em máy sưởi điện an toàn này nhé!
 
-4. Đồ gia dụng cồng kềnh (Tủ, kệ, nội thất lắp ráp)
-- Lý do hot: Các nhà bán đồ cồng kềnh bứt phá mạnh trên thương mại điện tử dịp mua sắm sắm sửa cuối năm.
-- Hook video: Muốn F5 lại căn nhà gọn gàng đón Tết? Tham khảo ngay mẫu kệ tủ thông minh cực tiện này!
+4. Đồ gia dụng cồng kềnh (Tủ lạnh, máy lớn)
+- Lý do hot: Các nhà bán hàng tăng tốc kinh doanh online dịp cuối năm để phục vụ nhu cầu thay mới đồ dùng.
+- Hook video: Mua đồ gia dụng cồng kềnh online dịp cuối năm giao tận nhà siêu tiện!
 
-5. Dụng cụ tập thể dục gia đình
-- Lý do hot: Xu hướng tập luyện tại nhà tăng cao khi mô hình phòng tập lớn gặp nhiều khó khăn.
-- Hook video: Không cần tốn tiền ra phòng tập, sở hữu bộ dụng cụ này là tha hồ giữ dáng tại nhà!
+5. Đồ gia dụng thương hiệu Việt Nam
+- Lý do hot: Sàn TMĐT đẩy mạnh các chương trình kết nối và livestream quảng bá hàng Việt.
+- Hook video: Đồ gia dụng hàng Việt giờ chất lượng đỉnh thế này, ngại gì không chốt đơn!
 
-📈 Xu hướng & Sự kiện sắp tới:
-- Shopee mở màn phiên livestream quảng bá hàng Việt vào ngày 1/12/2026.
-- Các thương hiệu tăng tốc chạy đua chương trình bán hàng Tết 2027 và đợt siêu sale 12.12.
-- Video ngắn và livestream bán hàng trên Shopee Live tiếp tục tăng trưởng mạnh mẽ.
+Xu hướng & Sự kiện sắp tới:
+- Các phiên livestream mua sắm sắm Tết 2027 đang bùng nổ, đặc biệt là phiên Shopee Live ngày 1/12.
+- Nhu cầu sắm Tết sớm tăng mạnh, ưu tiên sản phẩm chính hãng, an toàn và minh bạch nguồn gốc.
 
-Báo cáo đầy đủ: https://github.com/gosutank183/bao-cao-do-gia-dung/blob/main/bao-cao/2026-11-29.md
+Báo cáo đầy đủ: https://github.com/gosutank183/bao-cao-do-gia-dung/blob/main/bao-cao/2026-11-30.md
