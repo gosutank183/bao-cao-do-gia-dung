@@ -1,30 +1,11 @@
-📊 Báo cáo đồ gia dụng hot – 01/12/2026
+📊 Báo cáo đồ gia dụng hot – 04/12/2026
 
-Top sản phẩm gia dụng tiềm năng làm video (dựa trên xu hướng tin tức):
+1. Thiết bị sưởi & Máy sấy quần áo: Mưa rét diện rộng làm nhu cầu làm khô đồ đạc và giữ ấm tăng mạnh. Hook video: Mưa rét phơi đồ cả tuần không khô, đây chính là giải pháp cứu tinh cho mọi nhà!
+2. Máy lọc nước gia đình: Nhu cầu nước sạch tăng cao trong mùa mưa lũ nhằm đảm bảo an toàn sức khỏe. Hook video: Đừng chủ quan với nguồn nước mùa mưa lũ, chiếc máy lọc nước này sẽ bảo vệ sức khỏe cả nhà!
+3. Bếp từ & Bếp điện an toàn: Xu hướng chuyển đổi từ bếp gas sang bếp điện để phòng ngừa nguy cơ cháy nổ dịp cận Tết. Hook video: Nấu nướng mùa Tết lo nhất cháy nổ gas, đổi sang chiếc bếp từ thông minh này cực an tâm!
+4. Dụng cụ nhà bếp chuẩn an toàn: Người tiêu dùng chú trọng sản phẩm đạt tiêu chuẩn an toàn thực phẩm. Hook video: Mua dụng cụ nhà bếp đừng chỉ nhìn giá rẻ, tiêu chuẩn chất liệu này mới là điều bạn phải kiểm tra ngay!
+5. Máy tiệt trùng bình sữa an toàn: Cảnh báo thu hồi Baby Brezza khiến phụ huynh ưu tiên tìm sản phẩm chuẩn chất lượng. Hook video: Cảnh báo thiết bị tiệt trùng kém an toàn! Đâu là lựa chọn chuẩn chỉnh cho mẹ bỉm?
 
-1. Dụng cụ bếp thông minh
-Black Friday và đợt sale cuối năm ưu đãi sâu tới 50%, giá chỉ từ 99k.
-Hook: Chỉ từ 99k mà nâng cấp gian bếp xịn mịn thế này, bỏ qua đợt sale cuối năm là tiếc hừnh hực!
+Xu hướng & Sự kiện: Thị trường đang bước vào cao điểm sắm Tết sớm với tiêu chí ưu tiên hàng chính hãng, an toàn. Video ngắn và livestream trên Shopee, TikTok Shop tiếp tục là kênh chốt đơn bùng nổ dịp Sale 12.12 và Tết 2027.
 
-2. Quạt sưởi, máy sưởi điện an toàn
-Không khí lạnh tràn về, ngành y tế cảnh báo độc khí từ bếp than phòng kín nên máy sưởi điện rất được quan tâm.
-Hook: Cảnh báo đừng dùng bếp than sưởi ấm nữa, đổi ngay sang máy sưởi an toàn này cho cả nhà yên tâm!
-
-3. Hàng gia dụng cồng kềnh (Nội thất, tủ lạnh, máy giặt)
-Sức mua nhóm hàng lớn bứt phá trên sàn thương mại điện tử dịp mua sắm Tết.
-Hook: Năm hết Tết đến, muốn đổi tủ lạnh hay máy giặt lớn mà ngại chở về? Xem ngay cách đặt giao tận nhà cực khỏe này!
-
-4. Dụng cụ nhà bếp tiện ích phong cách tối giản
-Các sản phẩm tiện ích bếp nhỏ gọn được hội nội trợ đánh giá cao và tin dùng lại nhiều lần.
-Hook: Mấy món dụng cụ bếp tưởng đơn giản này mà dùng xong chỉ ước biết đến sớm hơn!
-
-5. Gốm sứ trang trí nhà cửa Bát Tràng
-Làng nghề truyền thống đẩy mạnh bán hàng trực tuyến phục vụ nhu cầu làm đẹp nhà cửa đón Tết.
-Hook: Tết này muốn không gian bếp sang hẳn lên? Bộ gốm Bát Tràng tinh tế này chính là chân ái!
-
-Xu hướng & Sự kiện nổi bật:
-- Mùa sắm Tết 2027 và siêu sale 12.12 đã chính thức khởi động trên Shopee và TikTok Shop.
-- Video ngắn và livestream tiếp tục là kênh chốt đơn chủ lực cho các sản phẩm gia dụng.
-- Nhu cầu đợt lạnh miền Bắc thúc đẩy các mặt hàng sưởi ấm và bảo vệ sức khỏe gia đình.
-
-Báo cáo đầy đủ: https://github.com/gosutank183/bao-cao-do-gia-dung/blob/main/bao-cao/2026-12-01.md
+Báo cáo đầy đủ: https://github.com/gosutank183/bao-cao-do-gia-dung/blob/main/bao-cao/2026-12-04.md
