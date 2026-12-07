@@ -1,26 +1,27 @@
-📊 Báo cáo đồ gia dụng hot – 06/12/2026
+📊 Báo cáo đồ gia dụng hot – 07/12/2026
 
-1. Cây thông và phụ kiện trang hoàng Giáng sinh
-Thị trường bước vào cao điểm làm đẹp nhà cửa đón Noel với mức giá ghi nhận từ 290.000 đồng đến gần 13 triệu đồng.
-Gợi ý hook: Ai bảo trang trí Noel là tốn kém, xem ngay cách biến hóa phòng khách lung linh với chi phí cực kỳ tiết kiệm này nhé!
+1. Bếp từ mini gia đình
+Lý do: Nhu cầu sắm đồ bếp dịp cuối năm tăng cao, nhiều nơi giảm giá sâu chỉ từ 590.000 đồng.
+Hook video: Bếp từ dùng Tết giá chưa tới 600k liệu có bền không?
 
-2. Máy sưởi gốm và đèn sưởi phòng tắm gia đình
-Thời tiết chuyển lạnh khiến nhu cầu sưởi ấm gia tăng, người dùng tìm kiếm phương án sưởi điện an toàn thay cho việc đốt than độc hại.
-Gợi ý hook: Trời rét buốt tuyệt đối chớ sưởi ấm sai cách, hãy sắm ngay chiếc máy sưởi gốm chống ngạt bảo vệ cả gia đình!
+2. Điều hòa nhiệt độ tiết kiệm điện
+Lý do: Các hệ thống điện máy đang xả kho cuối năm với giá dưới 6 triệu đồng.
+Hook video: Săn ngay điều hòa giá hời chưa tới 6 triệu dịp sale cuối năm!
 
-3. Nồi chiên không dầu và thiết bị gia dụng nhà bếp xả kho
-Các sàn thương mại điện tử và siêu thị khởi động đợt xả hàng cuối năm với mức ưu đãi giảm giá lên tới 70 phần trăm.
-Gợi ý hook: Đừng vội mua thiết bị gia dụng nếu bạn chưa xem qua cơ hội săn deal xả kho giảm sâu tới 70 phần trăm này!
+3. Cây thông Noel và phụ kiện trang trí
+Lý do: Vào mùa cao điểm Giáng sinh, mức giá phổ biến từ 290.000 đồng đến 13 triệu đồng.
+Hook video: Decor góc sống ảo Noel lung linh chỉ từ 290k!
 
-4. Bình và thiết bị lọc nước sạch gia đình mini
-Tình hình mưa lũ tại miền Trung làm dấy lên sự quan tâm lớn về nguồn nước sinh hoạt sạch và an toàn cho gia đình.
-Gợi ý hook: Nước sinh hoạt mùa mưa bão đang đục ngầu, giải pháp lọc nước sạch tiện lợi ngay tại nhà mà ai cũng nên có!
+4. Máy lọc nước gia đình
+Lý do: Nhu cầu nước sạch tăng mạnh trong mùa mưa lũ và dịp sửa sang nhà cửa.
+Hook video: Thiết bị gia dụng bảo vệ cả nhà khỏi nguồn nước bẩn mùa mưa lũ!
 
-5. Nồi lẩu điện mini đa năng
-Thời tiết lạnh cùng nhu cầu nấu ăn nhanh gọn tại không gian nhỏ thúc đẩy xu hướng dùng các loại nồi điện mini đa công dụng.
-Gợi ý hook: Cần chi ra ngoài trời lạnh buốt khi chỉ với chiếc nồi mini này bạn đã có ngay nồi lẩu nóng hổi tại phòng!
+5. Máy tiệt trùng gia dụng
+Lý do: Người tiêu dùng chú trọng chọn mua sản phẩm chính hãng, đạt tiêu chuẩn an toàn.
+Hook video: Mẹo chọn máy tiệt trùng gia đình an toàn không lo vi khuẩn!
 
 Xu hướng và sự kiện sắp tới:
-Sức mua trực tuyến cuối năm bùng nổ mạnh mẽ khi người Việt chi tới 1.600 tỷ đồng mỗi ngày trên sàn số và 75 phần trăm người dân đón Tết qua ứng dụng mua sắm. Các chiến dịch siêu sale 12.12 và khởi động Tết Đinh Mùi đang diễn ra rầm rộ, với ước tính doanh số mùa Tết có thể vượt 148.000 tỷ đồng và tăng trưởng khoảng 26 phần trăm.
+- Đợt Siêu Sale 12.12 trên Shopee đang tới gần, thời điểm vàng đẩy số affiliate.
+- Doanh số mua sắm Tết trên sàn thương mại điện tử dự kiến tăng 26%, tập trung vào sản phẩm gia dụng chất lượng cao.
 
-Báo cáo đầy đủ: https://github.com/gosutank183/bao-cao-do-gia-dung/blob/main/bao-cao/2026-12-06.md
+Báo cáo đầy đủ: https://github.com/gosutank183/bao-cao-do-gia-dung/blob/main/bao-cao/2026-12-07.md
