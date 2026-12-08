@@ -1,27 +1,25 @@
-📊 Báo cáo đồ gia dụng hot – 07/12/2026
+📊 Báo cáo đồ gia dụng hot – 08/12/2026
 
-1. Bếp từ mini gia đình
-Lý do: Nhu cầu sắm đồ bếp dịp cuối năm tăng cao, nhiều nơi giảm giá sâu chỉ từ 590.000 đồng.
-Hook video: Bếp từ dùng Tết giá chưa tới 600k liệu có bền không?
+1. Đồ gia dụng mini kho quốc tế dưới 1 triệu đồng
+Hàng quốc tế phân khúc này đạt doanh số vượt 6.200 tỷ đồng trên Shopee và người dùng đang tranh thủ sắm trước khi có điều chỉnh về thuế nhập khẩu.
+Hook video: Tranh thủ gom ngay món gia dụng quốc tế này trên Shopee trước khi đổi thuế, giá dưới 500 cành mà tiện bất ngờ!
 
-2. Điều hòa nhiệt độ tiết kiệm điện
-Lý do: Các hệ thống điện máy đang xả kho cuối năm với giá dưới 6 triệu đồng.
-Hook video: Săn ngay điều hòa giá hời chưa tới 6 triệu dịp sale cuối năm!
+2. Thiết bị sưởi ấm gia đình an toàn cho mùa đông
+Thời tiết lạnh sâu kèm theo các cảnh báo nguy hiểm do thói quen sưởi kín khí khiến nhu cầu máy sưởi gốm không đốt oxy tăng mạnh.
+Hook video: Đừng sưởi ấm kiểu nguy hiểm này nữa, đổi ngay sang máy sưởi gốm an toàn cho cả phòng ngủ mùa đông này!
 
-3. Cây thông Noel và phụ kiện trang trí
-Lý do: Vào mùa cao điểm Giáng sinh, mức giá phổ biến từ 290.000 đồng đến 13 triệu đồng.
-Hook video: Decor góc sống ảo Noel lung linh chỉ từ 290k!
+3. Dụng cụ sơ chế và nhà bếp tiện ích đón Tết
+Thị trường TMĐT bước vào mùa mua sắm Tết Đinh Mùi với dự báo chi tiêu trực tuyến dịp này ước đạt hơn 148.000 tỷ đồng, đồ bếp tiện ích giúp tiết kiệm thời gian nấu cỗ đang rất được quan tâm.
+Hook video: Muốn thảnh thơi nấu cỗ Tết không mệt mỏi thì xem ngay bộ dụng cụ làm bếp cực tiện lợi này nhé!
 
-4. Máy lọc nước gia đình
-Lý do: Nhu cầu nước sạch tăng mạnh trong mùa mưa lũ và dịp sửa sang nhà cửa.
-Hook video: Thiết bị gia dụng bảo vệ cả nhà khỏi nguồn nước bẩn mùa mưa lũ!
+4. Đồ gia dụng chính hãng Shopee Mall săn sale Tết
+Người mua có tâm lý hướng về hàng Mall để tránh bẫy lừa đảo voucher và hàng trôi nổi trong đợt cao điểm giảm giá đồ gia dụng cuối năm.
+Hook video: Cảnh giác bẫy mã giảm giá ảo trên mạng, muốn săn đồ gia dụng chính hãng đón Tết thì canh đúng đợt này nha!
 
-5. Máy tiệt trùng gia dụng
-Lý do: Người tiêu dùng chú trọng chọn mua sản phẩm chính hãng, đạt tiêu chuẩn an toàn.
-Hook video: Mẹo chọn máy tiệt trùng gia đình an toàn không lo vi khuẩn!
+5. Kệ và hộp lưu trữ sắp xếp nhà cửa đa năng
+Xu hướng cải tạo, thu dọn không gian ở dịp cận Tết của các gia đình và cư dân căn hộ đang thúc đẩy chuyển đổi cực tốt cho nhóm đồ tiện ích giá bình dân.
+Hook video: Nhà chật đến mấy cũng gọn gàng đón Tết chỉ nhờ mẹo sắp xếp bằng chiếc kệ đa năng này!
 
-Xu hướng và sự kiện sắp tới:
-- Đợt Siêu Sale 12.12 trên Shopee đang tới gần, thời điểm vàng đẩy số affiliate.
-- Doanh số mua sắm Tết trên sàn thương mại điện tử dự kiến tăng 26%, tập trung vào sản phẩm gia dụng chất lượng cao.
+Thị trường đang bước vào chiến dịch siêu sale đôi 12.12 và cao điểm sắm Tết Đinh Mùi 2027 với ước tính tăng trưởng 26%. Nhà sáng tạo nên tập trung video trải nghiệm thực tế, nhấn mạnh yếu tố an toàn và nguồn gốc chính hãng để tối ưu chuyển đổi affiliate.
 
-Báo cáo đầy đủ: https://github.com/gosutank183/bao-cao-do-gia-dung/blob/main/bao-cao/2026-12-07.md
+Báo cáo đầy đủ: https://github.com/gosutank183/bao-cao-do-gia-dung/blob/main/bao-cao/2026-12-08.md
