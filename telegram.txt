@@ -1,27 +1,26 @@
-📊 Báo cáo đồ gia dụng hot – 09/12/2026
+📊 Báo cáo đồ gia dụng hot – 10/12/2026
 
-1. Gia dụng thông minh mini dưới một triệu đồng
-Hàng ngoại nhập dưới một triệu đang bùng nổ sức mua trên sàn thương mại điện tử với doanh thu ấn tượng sau 11 tháng.
-Hook video: Món đồ gia dụng quốc tế chưa tới mấy trăm ngàn này đang làm mưa làm gió có thực sự thần thánh như lời đồn?
+1. Chảo gang nguyên khối
+Lý do: Xu hướng người dùng quay lại chuộng đồ bếp bền bỉ và an toàn hơn chảo chống dính.
+Hook: Tốn tiền thay chảo chống dính liên tục, sao bạn không thử món đồ huyền thoại này của mẹ?
 
-2. Dụng cụ nhà bếp tiện ích phục vụ nấu nướng
-Xu hướng tự nấu ăn và sáng tạo nội dung ẩm thực nở rộ khiến các món đồ bếp thông minh hỗ trợ nấu nướng được săn lùng.
-Hook video: Muốn nấu nướng vừa nhanh vừa nhàn như các đầu bếp mạng xã hội thì đừng bỏ qua món đồ nhỏ mà có võ này!
+2. Máy hút mùi kính phẳng vẫy tay
+Lý do: Mẫu máy hút mùi cảm ứng vẫy tay tiện lợi vừa ra mắt từ thương hiệu Hòa Phát.
+Hook: Bật máy hút mùi mà không cần chạm tay, công nghệ vẫy tay này có xịn như đồn?
 
-3. Thiết bị sưởi ấm gia đình an toàn
-Miền Bắc liên tiếp đón không khí lạnh kèm cảnh báo nguy cơ tai nạn do thói quen sưởi ấm sai cách của nhiều gia đình.
-Hook video: Trời trở rét đậm rồi, đừng sưởi ấm tùy tiện nữa mà hãy sắm ngay thiết bị vừa ấm vừa an toàn tuyệt đối này!
+3. Đồ gia dụng thông minh kho quốc tế
+Lý do: Phân khúc gia dụng nhập khẩu dưới 1 triệu đạt doanh số hơn 6.200 tỷ đồng trên Shopee.
+Hook: Gia dụng thông minh dưới 1 triệu từ kho quốc tế: Món nào đáng tiền, món nào phí tiền?
 
-4. Đầu lọc và thiết bị lọc nước sinh hoạt gia đình
-Nhu cầu bảo vệ sức khỏe và cải thiện chất lượng nguồn nước sinh hoạt gia đình đang là mối bận tâm hàng đầu hiện nay.
-Hook video: Nước sinh hoạt nhà bạn trông có thực sự sạch, thử lắp ngay món đồ nhỏ này để thấy điều bất ngờ nhé!
+4. Thiết bị sưởi ấm và máy hút ẩm
+Lý do: Miền Bắc liên tiếp đón không khí lạnh kèm mưa ẩm, nhu cầu giữ ấm và làm khô tăng cao.
+Hook: Trời lạnh mưa ẩm thế này, trang bị ngay món này để bảo vệ sức khỏe cả nhà!
 
-5. Đồ gia dụng làm sạch và dọn dẹp nhà cửa đón Tết
-Các hệ thống bán lẻ đang tung đợt xả kho giảm sâu chuẩn bị đón vụ mua sắm Tết Nguyên đán với sức cầu cực lớn.
-Hook video: Tết cận kề rồi, muốn dọn dẹp nhà cửa tinh tươm trong nháy mắt thì nhất định phải có trợ thủ này!
+5. Bộ dụng cụ làm bếp quay video
+Lý do: Trào lưu nấu ăn kiếm tiền bùng nổ, thúc đẩy người dùng đầu tư dụng cụ làm bếp đẹp.
+Hook: Đu trend nấu ăn kiếm tiền triệu, bộ dụng cụ căn bếp này giúp bạn quay video triệu view!
 
-Xu hướng và sự kiện sắp tới:
-Đại lễ mua sắm trực tuyến 12.12 đang là thời điểm vàng để đẩy mạnh video gắn link tiếp thị liên kết.
-Dự báo chi tiêu trực tuyến mùa Tết có thể vượt 148.000 tỷ đồng, tăng khoảng 26%, nhu cầu sắm sửa tân trang gia đình sẽ tiếp tục bùng nổ mạnh mẽ.
+Xu hướng và sự kiện:
+Thương mại điện tử bước vào đợt Siêu Sale 12.12 và chuẩn bị cho mùa mua sắm Tết 2027 với doanh số dự báo vượt 148.000 tỷ đồng trên Shopee và TikTok Shop. Nhu cầu đồ gia dụng tiện ích, thiết bị mùa đông và sản phẩm nhà bếp thông minh giá dưới 1 triệu đồng tiếp tục dẫn dắt thị trường.
 
-Báo cáo đầy đủ: https://github.com/gosutank183/bao-cao-do-gia-dung/blob/main/bao-cao/2026-12-09.md
+Báo cáo đầy đủ: https://github.com/gosutank183/bao-cao-do-gia-dung/blob/main/bao-cao/2026-12-10.md
