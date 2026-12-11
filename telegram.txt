@@ -1,26 +1,26 @@
-📊 Báo cáo đồ gia dụng hot – 10/12/2026
+📊 Báo cáo đồ gia dụng hot – 11/12/2026
 
-1. Chảo gang nguyên khối
-Lý do: Xu hướng người dùng quay lại chuộng đồ bếp bền bỉ và an toàn hơn chảo chống dính.
-Hook: Tốn tiền thay chảo chống dính liên tục, sao bạn không thử món đồ huyền thoại này của mẹ?
+1. Chảo gang đúc truyền thống
+Ly do: Nguoi dung xu huong chuyen tu chao chong dinh sang chao gang ben va an toan cho suc khoe.
+Hook: Ngung dung chao chong dinh lai neu ban chua biet su that nay ve chao gang!
 
-2. Máy hút mùi kính phẳng vẫy tay
-Lý do: Mẫu máy hút mùi cảm ứng vẫy tay tiện lợi vừa ra mắt từ thương hiệu Hòa Phát.
-Hook: Bật máy hút mùi mà không cần chạm tay, công nghệ vẫy tay này có xịn như đồn?
+2. Do gia dung kho quoc te duoi 1 trieu
+Ly do: Hang quoc te gia duoi 1 trieu dat doanh so hon 6200 ty dong tren Shopee.
+Hook: Top 3 mon gia dung duoi vai tram k sieu tien tren Shopee ma ban khong nen bo qua!
 
-3. Đồ gia dụng thông minh kho quốc tế
-Lý do: Phân khúc gia dụng nhập khẩu dưới 1 triệu đạt doanh số hơn 6.200 tỷ đồng trên Shopee.
-Hook: Gia dụng thông minh dưới 1 triệu từ kho quốc tế: Món nào đáng tiền, món nào phí tiền?
+3. Top 5 gia dụng giam gia dip 12/12
+Ly do: Shopee tung sieu sale 12/12 giam gia tien trieu cho nhieu thiet bi gia dinh.
+Hook: Dung voi chot don gia dung, xem ngay 5 mon dang giam tien trieu dip 12/12 nay!
 
-4. Thiết bị sưởi ấm và máy hút ẩm
-Lý do: Miền Bắc liên tiếp đón không khí lạnh kèm mưa ẩm, nhu cầu giữ ấm và làm khô tăng cao.
-Hook: Trời lạnh mưa ẩm thế này, trang bị ngay món này để bảo vệ sức khỏe cả nhà!
+4. Thiet bi suoi va gia dung mua lanh
+Ly do: Mien Bac chuan bi don khong khi lanh ret dam va mua am tang nhu cau do suoi.
+Hook: Troi bat dau ret dam roi, sam ngay mon gia dung nay de can phong luon am ap nhe!
 
-5. Bộ dụng cụ làm bếp quay video
-Lý do: Trào lưu nấu ăn kiếm tiền bùng nổ, thúc đẩy người dùng đầu tư dụng cụ làm bếp đẹp.
-Hook: Đu trend nấu ăn kiếm tiền triệu, bộ dụng cụ căn bếp này giúp bạn quay video triệu view!
+5. Review do gia dung phong bat
+Ly do: Chu de boc phot nhung mon gia dung tuong thong minh nhung ton tien dang rat hot.
+Hook: Phi tien vo cung, 3 mon gia dung tuong phat minh thien tai nhung mua ve chi chat nha!
 
-Xu hướng và sự kiện:
-Thương mại điện tử bước vào đợt Siêu Sale 12.12 và chuẩn bị cho mùa mua sắm Tết 2027 với doanh số dự báo vượt 148.000 tỷ đồng trên Shopee và TikTok Shop. Nhu cầu đồ gia dụng tiện ích, thiết bị mùa đông và sản phẩm nhà bếp thông minh giá dưới 1 triệu đồng tiếp tục dẫn dắt thị trường.
+Xu huong va Su kien:
+Su kien Siêu Sale 12.12 tren Shopee va dot khong khi lanh mien Bac dang la dong luc mua sam lon nhat. Hay tap trung lam video ngan ve do suoi, do gia dung nha bep va cac deal giam gia lon.
 
-Báo cáo đầy đủ: https://github.com/gosutank183/bao-cao-do-gia-dung/blob/main/bao-cao/2026-12-10.md
+Báo cáo đầy đủ: https://github.com/gosutank183/bao-cao-do-gia-dung/blob/main/bao-cao/2026-12-11.md
