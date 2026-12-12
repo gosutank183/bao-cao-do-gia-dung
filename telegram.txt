@@ -1,26 +1,29 @@
-📊 Báo cáo đồ gia dụng hot – 11/12/2026
+📊 Báo cáo đồ gia dụng hot – 12/12/2026
 
-1. Chảo gang đúc truyền thống
-Ly do: Nguoi dung xu huong chuyen tu chao chong dinh sang chao gang ben va an toan cho suc khoe.
-Hook: Ngung dung chao chong dinh lai neu ban chua biet su that nay ve chao gang!
+1. Thiết bị sưởi điện an toàn
+Miền Bắc rét đậm kéo dài, cơ quan chức năng cảnh báo tránh đốt than trong phòng kín nên máy sưởi điện rất được quan tâm.
+Hook video: Trời rét đậm mà tuyệt đối không được đốt than trong phòng kín, đây là giải pháp an toàn cho cả nhà!
 
-2. Do gia dung kho quoc te duoi 1 trieu
-Ly do: Hang quoc te gia duoi 1 trieu dat doanh so hon 6200 ty dong tren Shopee.
-Hook: Top 3 mon gia dung duoi vai tram k sieu tien tren Shopee ma ban khong nen bo qua!
+2. Chảo gang truyền thống
+Người dùng chuyển hướng ưu tiên đồ nấu an toàn cho sức khỏe thay cho chảo chống dính dễ bong tróc.
+Hook video: Bỏ ngay chảo chống dính bong tróc đi, chiếc chảo gang này nấu ăn bền bỉ cả chục năm vẫn tốt!
 
-3. Top 5 gia dụng giam gia dip 12/12
-Ly do: Shopee tung sieu sale 12/12 giam gia tien trieu cho nhieu thiet bi gia dinh.
-Hook: Dung voi chot don gia dung, xem ngay 5 mon dang giam tien trieu dip 12/12 nay!
+3. Máy hút mùi bếp cảm ứng vẫy tay
+Xu hướng gia dụng thông minh với tính năng vẫy tay không chạm giúp gian bếp luôn sạch mùi thức ăn.
+Hook video: Tay dính dầu mỡ không cần bấm nút, chỉ cần vẫy tay là chiếc máy này hút sạch mùi thức ăn!
 
-4. Thiet bi suoi va gia dung mua lanh
-Ly do: Mien Bac chuan bi don khong khi lanh ret dam va mua am tang nhu cau do suoi.
-Hook: Troi bat dau ret dam roi, sam ngay mon gia dung nay de can phong luon am ap nhe!
+4. Thiết bị dọn nhà giải phóng sức lao động
+Đang có đợt giảm giá mạnh tiền triệu trong ngày siêu sale 12/12, hỗ trợ đắc lực việc dọn dẹp cuối năm.
+Hook video: Việc nhà cuối năm ngập đầu, tranh thủ ngày hội mua sắm sắm ngay món này đang giảm tiền triệu!
 
-5. Review do gia dung phong bat
-Ly do: Chu de boc phot nhung mon gia dung tuong thong minh nhung ton tien dang rat hot.
-Hook: Phi tien vo cung, 3 mon gia dung tuong phat minh thien tai nhung mua ve chi chat nha!
+5. Đồ gia dụng nhà bếp nấu tiệc đa năng
+Nhu cầu sắm thiết bị nấu nướng nhanh gọn tăng cao để chuẩn bị đón các bữa tiệc tùng lễ hội.
+Hook video: Nấu cỗ đón lễ nhàn tênh không lo bận rộn nhờ món đồ gia dụng đa năng đang giảm sốc hôm nay!
 
-Xu huong va Su kien:
-Su kien Siêu Sale 12.12 tren Shopee va dot khong khi lanh mien Bac dang la dong luc mua sam lon nhat. Hay tap trung lam video ngan ve do suoi, do gia dung nha bep va cac deal giam gia lon.
+6. Đồ gia dụng mini kho quốc tế dưới 1 triệu đồng
+Nhóm hàng nhập khẩu giá bình dân đang tạo doanh thu khổng lồ trên sàn nhờ tính tiện dụng và giá rẻ.
+Hook video: Món đồ gia dụng thông minh giá dưới một triệu này thảo nào người ta đặt mua nhiều đến vậy!
 
-Báo cáo đầy đủ: https://github.com/gosutank183/bao-cao-do-gia-dung/blob/main/bao-cao/2026-12-11.md
+Thị trường hôm nay bùng nổ với ngày hội siêu sale 12/12 xả kho toàn sàn. Theo số liệu dự báo ước tính từ Metric, doanh số sắm Tết trên sàn thương mại điện tử dự kiến vượt 148 nghìn tỷ đồng, là thời điểm vàng để đẩy mạnh video giới thiệu đồ gia dụng.
+
+Báo cáo đầy đủ: https://github.com/gosutank183/bao-cao-do-gia-dung/blob/main/bao-cao/2026-12-12.md
