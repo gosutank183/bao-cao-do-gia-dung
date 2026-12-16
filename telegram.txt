@@ -1,30 +1,27 @@
-📊 Báo cáo đồ gia dụng hot – 14/12/2026
+📊 Báo cáo đồ gia dụng hot – 16/12/2026
 
-1. Đồ gia dụng mini quốc tế dưới 1 triệu đồng
-Nhóm hàng nhập giá rẻ đạt doanh thu khủng hơn 6.200 tỷ đồng trên sàn, sức mua cực kỳ lớn.
-Hook: Đừng vội mua đồ gia dụng tiền triệu nếu chưa biết 3 món đồ thông minh giá hạt dẻ này!
+1. Chảo gang đúc truyền thống
+Xu hướng dùng nồi chảo bền bỉ, lành tính thay thế đồ chống dính tăng cao.
+Hook: Bỏ chảo chống dính sang chảo gang, liệu có phiền phức như bạn nghĩ?
 
-2. Thiết bị sưởi ấm gia đình an toàn
-Miền Bắc rét đậm, chính quyền khuyến cáo tránh sưởi than phòng kín khiến nhu cầu sưởi điện tăng vọt.
-Hook: Trời rét căm căm tuyệt đối đừng đốt than trong phòng, hãy xem ngay giải pháp này!
+2. Máy sưởi điện và quạt sưởi ấm
+Miền Bắc đón đợt rét đậm, cơ quan chức năng khuyến cáo tránh sưởi than kín phòng.
+Hook: Trời rét căm căm, đừng đốt than trong nhà kín mà hãy sắm ngay món này!
 
-3. Chảo gang mộc làm bếp
-Xu hướng người nội trợ dần rời bỏ chảo chống dính thông thường để quay lại đồ gang bền khỏe.
-Hook: Tại sao hội sành nấu ăn lại rủ nhau bỏ chảo chống dính để dùng chảo gang?
+3. Bồn rửa bát tiện ích và phụ kiện tích hợp
+Người mua quan tâm thiết bị tiện nghi nhưng nơm nớp lo sự cố lắp đặt rò rỉ nước.
+Hook: Đu trend bồn rửa đa năng tiền triệu coi chừng rước bực vào người nếu bỏ qua điều này!
 
-4. Bồn rửa bát đa năng dạng thác
-Dù rất sốt nhưng nhiều người gặp phiền toái rò rỉ nước, tạo cơ hội cho video review thật.
-Hook: Định chi tiền sắm bồn rửa bát dạng thác theo trào lưu mạng thì phải xem hết video này!
+4. Máy lọc nước gia đình
+Cuối năm kích cầu lớn với nhiều chương trình quà tặng giá trị cao cho đồ điện gia dụng.
+Hook: Nâng cấp máy lọc nước chuẩn xịn đón năm mới với deal quà tặng cực hời.
 
-5. Hộp bảo quản thực phẩm, dụng cụ nhà bếp chính hãng
-Nhu cầu dọn bếp dự trữ đồ ăn cuối năm bùng nổ cùng các đợt xả kho ưu đãi sâu tới 80%.
-Hook: Mẹo gom cả bộ hộp đựng thực phẩm chính hãng giá siêu hời mùa xả kho cuối năm!
-
-6. Máy lọc nước gia đình
-Thiết bị thiết yếu chăm sóc sức khỏe đang có sức hút mạnh nhờ các gói quà tặng kích cầu lớn.
-Hook: Cách chọn máy lọc nước chuẩn sạch bảo vệ cả nhà mà lại tiết kiệm được tiền triệu!
+5. Thiết bị bếp hỗ trợ nấu nướng rảnh tay
+Các dòng máy làm bếp giảm giá mạnh dịp sale cuối năm giúp nhẹ gánh việc nhà.
+Hook: Nấu cỗ Tết không còn là nỗi sợ nếu căn bếp có bảo bối giải phóng sức lao động này!
 
 Xu hướng và sự kiện sắp tới:
-Theo dữ liệu từ Metric, dự báo người dùng có thể chi hơn 148.000 tỷ đồng sắm Tết trên Shopee và TikTok Shop. Nhu cầu đồ sưởi ấm mùa đông và đồ gia dụng làm mới gian bếp dịp Tết sẽ là trọng tâm tăng trưởng lớn nhất thời gian tới.
+Đợt rét sâu tại miền Bắc thúc đẩy mạnh nhu cầu thiết bị sưởi ấm an toàn cho gia đình.
+Khách hàng mua sắm online đang đề cao sản phẩm uy tín, có nguồn gốc rõ ràng do tâm lý lo ngại hàng nhái dịp cao điểm cận Tết.
 
-Báo cáo đầy đủ: https://github.com/gosutank183/bao-cao-do-gia-dung/blob/main/bao-cao/2026-12-14.md
+Báo cáo đầy đủ: https://github.com/gosutank183/bao-cao-do-gia-dung/blob/main/bao-cao/2026-12-16.md
