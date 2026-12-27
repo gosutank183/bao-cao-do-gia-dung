@@ -1,30 +1,21 @@
-📊 Báo cáo đồ gia dụng hot – 26/12/2026
+📊 Báo cáo đồ gia dụng hot – 27/12/2026
 
-1. Máy sưởi gia đình
-Lý do: Miền Bắc rét buốt với nhiệt độ dưới 10 độ C khiến nhu cầu tìm kiếm máy sưởi tăng vọt theo xu hướng thị trường.
-Gợi ý hook video: Trời rét buốt dưới 10 độ thế này, bật chiếc máy này đúng 30 giây là cả phòng ấm ran!
+1. Thiết bị sưởi ấm gia đình: Nhu cầu tăng vọt do không khí lạnh miền Bắc hạ dưới 10 độ C.
+Hook: Rét đậm rét hại tràn về, đây là 3 thiết bị sưởi ấm an toàn nhất cho gia đình có người già và trẻ nhỏ!
 
-2. Đồ giữ nhiệt (bình, cốc giữ ấm)
-Lý do: Đợt rét đậm kích hoạt sức mua mạnh mẽ đối với các sản phẩm giữ nhiệt nước và đồ ăn cho gia đình.
-Gợi ý hook video: Mùa đông này ra ngoài mà không có chiếc bình giữ ấm suốt 12 tiếng này thì quá thiếu sót!
+2. Khay đựng mứt Tết: Thuộc nhóm sản phẩm trang trí và chuẩn bị Tết được tìm kiếm nhiều dịp cuối năm.
+Hook: Chưa đến Tết nhưng khay mứt xinh xỉu này đã bùng nổ tìm kiếm, xem ngay kẻo hết hàng!
 
-3. Khay đựng mứt Tết
-Lý do: Nằm trong nhóm mặt hàng trang hoàng nhà cửa đón Tết có lượng tìm kiếm bùng nổ nhất trên sàn trực tuyến.
-Gợi ý hook video: Bàn trà ngày Tết trông có sang chảnh hay không phụ thuộc hết vào chiếc khay mứt này!
+3. Nồi chiên không dầu và nồi cơm điện: Các dòng đồ gia dụng nhà bếp thiết yếu phục vụ nhu cầu nấu nướng dọn Tết.
+Hook: Cuối năm đổi nồi chiên không dầu mới để làm tiệc Tết nhanh gọn, giá cực kỳ hợp lý!
 
-4. Đồ nhựa gia dụng tiện ích (hộp thực phẩm, kệ tủ)
-Lý do: Nhu cầu dọn dẹp nhà cửa cuối năm gắn liền với xu hướng tiêu dùng sản phẩm bền vững từ các thương hiệu Việt.
-Gợi ý hook video: Dọn nhà đón Tết mà không biết bộ hộp sắp xếp này thì vừa tốn chỗ vừa bừa bộn!
+4. Đồ gia dụng nhà bếp tiện ích dưới 200.000đ: Các sản phẩm thông minh nhỏ gọn giúp tiết kiệm chi phí mua sắm.
+Hook: Top 5 món đồ gia dụng dưới 200k đáng mua nhất năm 2026 giúp bạn tiết kiệm tiền cực đỉnh!
 
-5. Ổ cắm điện chống cháy tự ngắt
-Lý do: Người dân quan tâm nâng cao an toàn điện gia dụng sau các cảnh báo nguy cơ chập cháy dịp cận Tết.
-Gợi ý hook video: Đừng để thói quen dùng ổ cắm lỏng lẻo gây họa cuối năm, đổi ngay dòng tự ngắt chống giật này!
-
-6. Dụng cụ nhà bếp tiện ích phân khúc dưới 200.000đ
-Lý do: Người mua chuộng các món đồ bếp thông minh giá bình dân vừa túi tiền và muốn thay mới đồ dùng ẩm mốc.
-Gợi ý hook video: Chưa tới 200 cành nhưng chiếc dụng cụ này giải quyết sạch nỗi lo ẩm mốc trong căn bếp của bạn!
+5. Đồ gia dụng nhựa xanh bền vững: Xu hướng tiêu dùng sản phẩm nhựa thân thiện môi trường đang được đẩy mạnh.
+Hook: Muốn căn bếp vừa gọn vừa bảo vệ môi trường, thử ngay bộ đồ nhựa gia dụng thế hệ mới này!
 
 Xu hướng và sự kiện sắp tới:
-Thị trường Tết 2027 trên sàn trực tuyến ước tính dự báo vượt 148.000 tỷ đồng, sức mua tập trung mạnh vào hàng Việt Nam. Sự kết hợp giữa thời tiết rét đậm và tâm lý sắm sửa đón Tết là cơ hội lớn nhất để đẩy mạnh các video tiếp thị liên kết đồ gia dụng.
+Thị trường mua sắm Tết Nguyên đán 2027 trên sàn thương mại điện tử đang bước vào giai đoạn bùng nổ, dự báo doanh số trực tuyến có thể vượt 148.000 tỷ đồng. Người tiêu dùng ưu tiên sắm Tết sớm, tập trung vào đồ gia dụng nội địa và thiết bị sưởi mùa lạnh.
 
-Báo cáo đầy đủ: https://github.com/gosutank183/bao-cao-do-gia-dung/blob/main/bao-cao/2026-12-26.md
+Báo cáo đầy đủ: https://github.com/gosutank183/bao-cao-do-gia-dung/blob/main/bao-cao/2026-12-27.md
