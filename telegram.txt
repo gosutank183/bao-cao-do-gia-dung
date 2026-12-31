@@ -1,30 +1,26 @@
-📊 Báo cáo đồ gia dụng hot – 30/12/2026
+📊 Báo cáo đồ gia dụng hot – 31/12/2026
 
-1. Khay mứt và đĩa bánh kẹo Tết
-Xu hướng mua sớm tăng cao, khay mứt lọt top mặt hàng gia dụng tìm kiếm hàng đầu trên sàn trực tuyến.
-Hook: Chưa hết tháng 12 mà mẫu khay mứt này đã sắp cháy hàng, không xem sớm cận Tết chỉ có mua đắt!
+1. Ổ cắm thông minh Xiaomi
+Có màn hình hiển thị công suất, Wi-Fi 6, chịu tải 2500W, giá hơn 250.000 đồng.
+Hook: Ổ cắm điện hơn 200k mà có cả màn hình lẫn Wi-Fi 6 thì có đáng tiền?
 
-2. Thiết bị sưởi ấm gia đình (quạt sưởi, đèn sưởi)
-Miền Bắc rét buốt kéo dài xuyên Tết Dương lịch khiến sức mua thiết bị làm ấm tăng vọt.
-Hook: Trời rét căm căm thế này, nhà có người già và trẻ nhỏ nhất định phải sắm ngay chiếc máy này!
+2. Cọ điện vệ sinh Xiaomi Mijia
+Tích hợp 6 đầu cọ nam châm linh hoạt, hỗ trợ dọn dẹp đón Tết, giá khoảng 345.000 đồng.
+Hook: Dọn nhà đón Tết nhàn hạ nhờ chiếc cọ điện tự xoay đa năng này!
 
-3. Hộp và kệ nhựa phân loại đồ đạc
-Nhu cầu dọn dẹp cuối năm theo nguyên tắc gọn gàng kết hợp xu hướng chuộng nhựa gia dụng chuẩn thương hiệu Việt.
-Hook: Áp dụng quy tắc dọn nhà đón Tết, nhà chật mấy cũng thành ngăn nắp chỉ nhờ bộ hộp này!
+3. Thiết bị sưởi ấm mùa đông
+Sức mua gia tăng mạnh tại khu vực phía Bắc do thời tiết rét đậm.
+Hook: Gió mùa rét đậm về rồi, đây là chiếc máy sưởi chân chân chân cho cả phòng!
 
-4. Ấm đun nước siêu tốc
-Mùa lạnh đẩy mạnh nhu cầu pha trà nước nóng, tò mò về công năng đế xoay tiện lợi.
-Hook: Dùng ấm siêu tốc mỗi ngày nhưng đố bạn biết vì sao chân đế lại xoay tròn được 360 độ?
+4. Thiết bị bếp Hòa Phát
+Sản phẩm thương hiệu Việt uy tín lọt top 5 bình chọn Tech Awards 2026.
+Hook: Bếp gia dụng thương hiệu Việt lọt top giải thưởng công nghệ có gì hot?
 
-5. Đồ làm bếp an toàn không độc hại
-Người tiêu dùng cảnh giác cao độ trước cảnh báo nguy cơ sức khỏe từ vật dụng bếp kém chuẩn.
-Hook: Kiểm tra ngay gian bếp nhà bạn, vứt bỏ ngay món đồ này nếu không muốn rước bệnh vào người!
+5. Đồ gia dụng nhựa Duy Tân
+Sản phẩm nhựa tiêu dùng xanh và bền vững được đẩy mạnh trên Shopee và TikTok Shop.
+Hook: Món đồ nhựa gia dụng quốc dân nay đã nâng cấp theo xu hướng xanh!
 
-6. Ổ cắm tự ngắt điện chống cháy nổ
-Nhu cầu kiểm soát an toàn điện cuối năm gia tăng theo các khuyến cáo đề phòng hỏa hoạn gia đình.
-Hook: Đừng để xảy ra sự cố đáng tiếc dịp cận Tết, thay ngay chiếc ổ cắm tự ngắt chống chập cháy này!
+Xu hướng và sự kiện sắp tới:
+Thị trường đang vào đợt cao điểm sắm Tết Nguyên đán 2027 khởi động sớm. Người mua tập trung tìm kiếm các thiết bị dọn dẹp nhà cửa cuối năm và giải pháp an toàn điện gia đình.
 
-Xu hướng nổi bật: Làn sóng sắm Tết khởi động sớm kỷ lục với doanh số online dự báo tăng mạnh, người mua ưu tiên sản phẩm thương hiệu Việt uy tín và dễ phát sinh mua sắm ngẫu hứng qua video ngắn.
-Sự kiện cần đón đầu: Đợt rét đậm dịp Tết Dương lịch và mùa cao điểm Siêu Sale Tết trên Shopee đang là thời cơ vàng để bùng nổ đơn hàng affiliate.
-
-Báo cáo đầy đủ: https://github.com/gosutank183/bao-cao-do-gia-dung/blob/main/bao-cao/2026-12-30.md
+Báo cáo đầy đủ: https://github.com/gosutank183/bao-cao-do-gia-dung/blob/main/bao-cao/2026-12-31.md
