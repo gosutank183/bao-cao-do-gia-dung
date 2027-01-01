@@ -1,26 +1,31 @@
-📊 Báo cáo đồ gia dụng hot – 31/12/2026
+📊 Báo cáo đồ gia dụng hot – 01/01/2027
 
-1. Ổ cắm thông minh Xiaomi
-Có màn hình hiển thị công suất, Wi-Fi 6, chịu tải 2500W, giá hơn 250.000 đồng.
-Hook: Ổ cắm điện hơn 200k mà có cả màn hình lẫn Wi-Fi 6 thì có đáng tiền?
+1. Thiết bị sưởi ấm gia đình (quạt sưởi, máy sưởi gốm)
+Lý do: Không khí lạnh tăng cường đẩy nhiệt độ xuống 12–14 độ C, thị trường đồ sưởi ấm ghi nhận nhu cầu mua tăng vọt.
+Hook video: Rét đậm dưới 14 độ tràn về, đây là món đồ gia dụng cứu cánh cả nhà bạn không thể thiếu mùa này!
 
-2. Cọ điện vệ sinh Xiaomi Mijia
-Tích hợp 6 đầu cọ nam châm linh hoạt, hỗ trợ dọn dẹp đón Tết, giá khoảng 345.000 đồng.
-Hook: Dọn nhà đón Tết nhàn hạ nhờ chiếc cọ điện tự xoay đa năng này!
+2. Ổ cắm điện thông minh có màn hình hiển thị
+Lý do: Xu hướng tối ưu thiết bị gia đình thông minh với giá phổ biến hơn 250.000 đồng, chịu tải lớn và quản lý điện năng tiện lợi.
+Hook video: Hơn hai trăm nghìn cho chiếc ổ cắm thông minh có cả màn hình đo điện, liệu có thực sự đáng tiền?
 
-3. Thiết bị sưởi ấm mùa đông
-Sức mua gia tăng mạnh tại khu vực phía Bắc do thời tiết rét đậm.
-Hook: Gió mùa rét đậm về rồi, đây là chiếc máy sưởi chân chân chân cho cả phòng!
+3. Thiết bị nhà bếp đa năng tối ưu diện tích
+Lý do: Xu hướng thiết kế bếp năm 2027 hướng đến tính năng đa dụng, tinh gọn nhằm giải phóng không gian nhà ở.
+Hook video: Năm 2027 rồi, căn bếp nhỏ mà muốn gọn gàng tiện nghi thì nhất định phải đổi sang dòng đồ bếp này!
 
-4. Thiết bị bếp Hòa Phát
-Sản phẩm thương hiệu Việt uy tín lọt top 5 bình chọn Tech Awards 2026.
-Hook: Bếp gia dụng thương hiệu Việt lọt top giải thưởng công nghệ có gì hot?
+4. Dụng cụ dọn dẹp và sắp xếp nhà cửa
+Lý do: Trào lưu tổng vệ sinh đón năm mới theo quy tắc giữ và loại bỏ đang thu hút sự quan tâm lớn của người tiêu dùng.
+Hook video: Dọn nhà đón năm mới mà chưa biết mẹo này thì nhà bạn dọn mãi vẫn không thể gọn gàng được!
 
-5. Đồ gia dụng nhựa Duy Tân
-Sản phẩm nhựa tiêu dùng xanh và bền vững được đẩy mạnh trên Shopee và TikTok Shop.
-Hook: Món đồ nhựa gia dụng quốc dân nay đã nâng cấp theo xu hướng xanh!
+5. Dụng cụ nhà bếp kháng khuẩn thay mới định kỳ
+Lý do: Mối lo ngại về sức khỏe trước các cảnh báo vi khuẩn tích tụ trong đồ làm bếp cũ kích thích nhu cầu thay mới.
+Hook video: Đừng tiếc tiền giữ lại đồ bếp cũ này, đây chính là ổ vi khuẩn gây hại bạn cần thay ngay trước Tết!
+
+6. Ấm đun siêu tốc có đế xoay linh hoạt
+Lý do: Món đồ quen thuộc mùa lạnh được quan tâm trở lại nhờ các nội dung giải thích công năng thiết kế tiện ích.
+Hook video: Dùng ấm đun nước bấy lâu nay nhưng bạn đã thực sự hiểu hết công dụng của chiếc đế xoay này chưa?
 
 Xu hướng và sự kiện sắp tới:
-Thị trường đang vào đợt cao điểm sắm Tết Nguyên đán 2027 khởi động sớm. Người mua tập trung tìm kiếm các thiết bị dọn dẹp nhà cửa cuối năm và giải pháp an toàn điện gia đình.
+Thị trường gia dụng đang bước vào đợt cao điểm sắm sửa phục vụ Tết 2027 trên các sàn thương mại điện tử.
+Thời tiết mùa đông rét đậm tiếp tục kích thích sức mua mạnh mẽ đối với các thiết bị sưởi ấm và tiện ích gia đình đa năng.
 
-Báo cáo đầy đủ: https://github.com/gosutank183/bao-cao-do-gia-dung/blob/main/bao-cao/2026-12-31.md
+Báo cáo đầy đủ: https://github.com/gosutank183/bao-cao-do-gia-dung/blob/main/bao-cao/2027-01-01.md
